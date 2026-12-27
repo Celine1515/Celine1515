@@ -1,11 +1,11 @@
-<p align="center"><a href="https://celine1515.github.io/Celine1515/"><img src="assets/hero-ad7fb07c.jpg" alt="Celine builds 16 social media scrapers for Facebook, Instagram, X, Reddit, YouTube and Threads" width="100%"></a></p>
-<p align="center"><img src="assets/ticker.svg" alt="Now available social media scrapers" width="100%"></p>
+<p align="center"><a href="https://celine1515.github.io/Celine1515/"><img src="assets/hero-918a3f4c.jpg" alt="Celine builds 16 social media scrapers for Facebook, Instagram, X, Reddit, YouTube and Threads" width="100%"></a></p>
+<p align="center"><img src="assets/ticker-998420c2.svg" alt="Now available social media scrapers" width="100%"></p>
 
 <p align="center"><a href="https://apify.com/social_developer"><img src="https://img.shields.io/badge/Apify-All%20scrapers-246DFF?style=for-the-badge" alt="Apify"></a> <a href="https://celine1515.github.io/Celine1515/"><img src="https://img.shields.io/badge/Website-Interactive%20hub-111827?style=for-the-badge" alt="Website"></a> <a href="https://dev.to/celine1515"><img src="https://img.shields.io/badge/DEV-Articles-0A0A0A?style=for-the-badge" alt="DEV"></a> <a href="mailto:socialdeveloperx@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-7C3AED?style=for-the-badge" alt="Email"></a></p>
 
 ## About me
 
-Hi, I'm Celine. I build scrapers that turn public social media into clean tables. You paste a link, a username or a keyword, and you get back one tidy row for every post, comment or profile.
+Hi, I'm Celine. I build scrapers that turn public social media posts, reels and comments into clean tables. You paste a link, a username or a keyword, and you get back one tidy row for every result.
 
 Each scraper does one job and does it well. They all run on Apify, they only read public data, and none of them asks for your own social media login. You can click through them in a browser, call them from Python or hand them to an AI agent.
 
@@ -22,6 +22,16 @@ Each scraper does one job and does it well. They all run on Apify, they only rea
 
 <p align="center"><a href="https://celine1515.github.io/Celine1515/#youtube"><img src="assets/platform-youtube-82f9266f.jpg" alt="YouTube scrapers. Video and Shorts statistics from a link" width="49%"></a>
 <a href="https://celine1515.github.io/Celine1515/#threads"><img src="assets/platform-threads-349f9ad5.jpg" alt="Threads scrapers. Profile posts with engagement and views" width="49%"></a></p>
+
+## Comment scrapers
+
+Export the conversation under any public post or reel to Excel, CSV or JSON.
+
+| Scraper | What you get | Links |
+| --- | --- | --- |
+| **Facebook comments** | Comments and replies from posts, reels and videos, with reactions and date filters. | [Run](https://apify.com/social_developer/facebook-comments-scraper) and [Guide](https://celine1515.github.io/facebook-comments-scraper/) |
+| **Instagram comments** | Comments from posts and reels in bulk, with likes, dates and usernames. | [Run](https://apify.com/social_developer/instagram-comments-scraper) and [Guide](https://celine1515.github.io/instagram-comments-scraper/) |
+| **Reddit comments** | Full nested comment threads from posts and subreddits without an API key. | [Run](https://apify.com/social_developer/reddit-post-scraper) and [Guide](https://celine1515.github.io/reddit-comment-scraper/) |
 
 ## The full collection
 
