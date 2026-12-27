@@ -1,4 +1,4 @@
-<p align="center"><a href="https://celine1515.github.io/Celine1515/"><img src="assets/hero.jpg" alt="Celine builds 16 social media scrapers for Facebook, Instagram, X, Reddit, YouTube and Threads" width="100%"></a></p>
+<p align="center"><a href="https://celine1515.github.io/Celine1515/"><img src="assets/hero-ad7fb07c.jpg" alt="Celine builds 16 social media scrapers for Facebook, Instagram, X, Reddit, YouTube and Threads" width="100%"></a></p>
 <p align="center"><img src="assets/ticker.svg" alt="Now available social media scrapers" width="100%"></p>
 
 <p align="center"><a href="https://apify.com/social_developer"><img src="https://img.shields.io/badge/Apify-All%20scrapers-246DFF?style=for-the-badge" alt="Apify"></a> <a href="https://celine1515.github.io/Celine1515/"><img src="https://img.shields.io/badge/Website-Interactive%20hub-111827?style=for-the-badge" alt="Website"></a> <a href="https://dev.to/celine1515"><img src="https://img.shields.io/badge/DEV-Articles-0A0A0A?style=for-the-badge" alt="DEV"></a> <a href="mailto:socialdeveloperx@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-7C3AED?style=for-the-badge" alt="Email"></a></p>
@@ -14,14 +14,14 @@ Each scraper does one job and does it well. They all run on Apify, they only rea
 
 ## Pick a platform
 
-<p align="center"><a href="https://celine1515.github.io/Celine1515/#facebook"><img src="assets/platform-facebook.jpg" alt="Facebook scrapers. Pages, posts, reels, play counts and comments" width="49%"></a>
-<a href="https://celine1515.github.io/Celine1515/#instagram"><img src="assets/platform-instagram.jpg" alt="Instagram scrapers. Profiles, posts, reels, comments and creators" width="49%"></a></p>
+<p align="center"><a href="https://celine1515.github.io/Celine1515/#facebook"><img src="assets/platform-facebook-4e5f153e.jpg" alt="Facebook scrapers. Pages, posts, reels, play counts and comments" width="49%"></a>
+<a href="https://celine1515.github.io/Celine1515/#instagram"><img src="assets/platform-instagram-9afabb3d.jpg" alt="Instagram scrapers. Profiles, posts, reels, comments and creators" width="49%"></a></p>
 
-<p align="center"><a href="https://celine1515.github.io/Celine1515/#x"><img src="assets/platform-x.jpg" alt="X scrapers. Timelines, keyword search, people and trends" width="49%"></a>
-<a href="https://celine1515.github.io/Celine1515/#reddit"><img src="assets/platform-reddit.jpg" alt="Reddit scrapers. Posts and comment threads without an API key" width="49%"></a></p>
+<p align="center"><a href="https://celine1515.github.io/Celine1515/#x"><img src="assets/platform-x-7ff764e0.jpg" alt="X scrapers. Timelines, keyword search, people and trends" width="49%"></a>
+<a href="https://celine1515.github.io/Celine1515/#reddit"><img src="assets/platform-reddit-09193102.jpg" alt="Reddit scrapers. Posts and comment threads without an API key" width="49%"></a></p>
 
-<p align="center"><a href="https://celine1515.github.io/Celine1515/#youtube"><img src="assets/platform-youtube.jpg" alt="YouTube scrapers. Video and Shorts statistics from a link" width="49%"></a>
-<a href="https://celine1515.github.io/Celine1515/#threads"><img src="assets/platform-threads.jpg" alt="Threads scrapers. Profile posts with engagement and views" width="49%"></a></p>
+<p align="center"><a href="https://celine1515.github.io/Celine1515/#youtube"><img src="assets/platform-youtube-82f9266f.jpg" alt="YouTube scrapers. Video and Shorts statistics from a link" width="49%"></a>
+<a href="https://celine1515.github.io/Celine1515/#threads"><img src="assets/platform-threads-349f9ad5.jpg" alt="Threads scrapers. Profile posts with engagement and views" width="49%"></a></p>
 
 ## The full collection
 
@@ -89,13 +89,13 @@ Open a platform to see what each scraper takes and what it returns.
 
 ## How it works
 
-<p align="center"><img src="assets/pipeline.jpg" alt="Input, collect, clean and use" width="100%"></p>
+<p align="center"><img src="assets/pipeline-b7ffb39c.jpg" alt="Input, collect, clean and use" width="100%"></p>
 
 You choose the scraper and paste your input. The scraper runs on Apify's servers, reads the public pages and saves every result as a structured row. From there you can download a spreadsheet, pull the data into your code or let an AI assistant read it for you.
 
 ## Field notes on social data
 
-<p align="center"><a href="https://celine1515.github.io/Celine1515/#notes"><img src="assets/notes.jpg" alt="Six rules for better social data" width="100%"></a></p>
+<p align="center"><a href="https://celine1515.github.io/Celine1515/#notes"><img src="assets/notes-6d13fd71.jpg" alt="Six rules for better social data" width="100%"></a></p>
 
 <details><summary><b>Measure engagement fairly</b></summary>
 
@@ -297,6 +297,6 @@ These scrapers only collect publicly available data. Public data can still conta
 
 </details>
 
-<p align="center"><a href="mailto:socialdeveloperx@gmail.com"><img src="assets/contact.jpg" alt="Need a custom scraper? Email socialdeveloperx@gmail.com" width="100%"></a></p>
+<p align="center"><a href="mailto:socialdeveloperx@gmail.com"><img src="assets/contact-c2e127a1.jpg" alt="Need a custom scraper? Email socialdeveloperx@gmail.com" width="100%"></a></p>
 
 <p align="center"><sub>Celine is an independent developer and is not affiliated with any of the platforms listed here. Last updated December 27, 2026.</sub></p>
