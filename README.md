@@ -14,14 +14,14 @@ Each scraper does one job and does it well. They all run on Apify, they only rea
 
 ## Pick a platform
 
-<p align="center"><a href="https://celine1515.github.io/Celine1515/#facebook"><img src="assets/card-facebook.jpg" alt="Facebook scrapers. Pages, posts, reels, play counts and comments" width="49%"></a>
-<a href="https://celine1515.github.io/Celine1515/#instagram"><img src="assets/card-instagram.jpg" alt="Instagram scrapers. Profiles, posts, reels, comments and creators" width="49%"></a></p>
+<p align="center"><a href="https://celine1515.github.io/Celine1515/#facebook"><img src="assets/platform-facebook.jpg" alt="Facebook scrapers. Pages, posts, reels, play counts and comments" width="49%"></a>
+<a href="https://celine1515.github.io/Celine1515/#instagram"><img src="assets/platform-instagram.jpg" alt="Instagram scrapers. Profiles, posts, reels, comments and creators" width="49%"></a></p>
 
-<p align="center"><a href="https://celine1515.github.io/Celine1515/#x"><img src="assets/card-x.jpg" alt="X scrapers. Timelines, keyword search, people and trends" width="49%"></a>
-<a href="https://celine1515.github.io/Celine1515/#reddit"><img src="assets/card-reddit.jpg" alt="Reddit scrapers. Posts and comment threads without an API key" width="49%"></a></p>
+<p align="center"><a href="https://celine1515.github.io/Celine1515/#x"><img src="assets/platform-x.jpg" alt="X scrapers. Timelines, keyword search, people and trends" width="49%"></a>
+<a href="https://celine1515.github.io/Celine1515/#reddit"><img src="assets/platform-reddit.jpg" alt="Reddit scrapers. Posts and comment threads without an API key" width="49%"></a></p>
 
-<p align="center"><a href="https://celine1515.github.io/Celine1515/#youtube"><img src="assets/card-youtube.jpg" alt="YouTube scrapers. Video and Shorts statistics from a link" width="49%"></a>
-<a href="https://celine1515.github.io/Celine1515/#threads"><img src="assets/card-threads.jpg" alt="Threads scrapers. Profile posts with engagement and views" width="49%"></a></p>
+<p align="center"><a href="https://celine1515.github.io/Celine1515/#youtube"><img src="assets/platform-youtube.jpg" alt="YouTube scrapers. Video and Shorts statistics from a link" width="49%"></a>
+<a href="https://celine1515.github.io/Celine1515/#threads"><img src="assets/platform-threads.jpg" alt="Threads scrapers. Profile posts with engagement and views" width="49%"></a></p>
 
 ## The full collection
 
