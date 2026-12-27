@@ -34,7 +34,7 @@ Open a platform to see what each scraper takes and what it returns.
 | **Facebook Reels Play Count** | Reel and video links | Exact play counts | [Run](https://apify.com/social_developer/facebook-playcount-scraper) and [Guide](https://celine1515.github.io/facebook-reels-play-count-scraper/) |
 | **Facebook Posts and Reels** | Post and reel links | Captions, plays, reactions and shares | [Run](https://apify.com/social_developer/facebook-posts-links-scraper) and [Guide](https://celine1515.github.io/facebook-post-scraper/) |
 | **Facebook Pages and Profiles** | Page, profile or group links | Posts with engagement for a date range | [Run](https://apify.com/social_developer/facebook-profile-page-scraper) and [Guide](https://celine1515.github.io/facebook-page-scraper/) |
-| **Facebook Comments** 🆕 | Post and reel links | Comments and replies with reactions | [Run](https://apify.com/social_developer/facebook-comments-scraper) |
+| **Facebook Comments** 🆕 | Post and reel links | Comments and replies with reactions | [Run](https://apify.com/social_developer/facebook-comments-scraper) and [Guide](https://celine1515.github.io/facebook-comments-scraper/) |
 
 </details>
 
@@ -45,8 +45,8 @@ Open a platform to see what each scraper takes and what it returns.
 | **Instagram Reels** | Reel links | Views, likes, comments and music | [Run](https://apify.com/social_developer/instagram-reels-scraper) and [Guide](https://celine1515.github.io/instagram-reels-scraper/) |
 | **Instagram Posts** | Post links | Likes, comments, captions and hashtags | [Run](https://apify.com/social_developer/instagram-post-link-scraper) and [Guide](https://celine1515.github.io/instagram-post-scraper/) |
 | **Instagram Follower Count** | Usernames | Followers, bio and website | [Run](https://apify.com/social_developer/instagram-follower-count-scraper) and [Guide](https://celine1515.github.io/instagram-follower-count-scraper/) |
-| **Instagram Comments** 🆕 | Post and reel links | Comment text, likes and usernames | [Run](https://apify.com/social_developer/instagram-comments-scraper) |
-| **Instagram Profile Posts** 🆕 | Usernames and a date | Posts and reels with likes and views | [Run](https://apify.com/social_developer/instagram-profile-posts-scraper) |
+| **Instagram Comments** 🆕 | Post and reel links | Comment text, likes and usernames | [Run](https://apify.com/social_developer/instagram-comments-scraper) and [Guide](https://celine1515.github.io/instagram-comments-scraper/) |
+| **Instagram Profile Posts** 🆕 | Usernames and a date | Posts and reels with likes and views | [Run](https://apify.com/social_developer/instagram-profile-posts-scraper) and [Guide](https://celine1515.github.io/instagram-profile-scraper/) |
 | **India Instagram Influencers** | Category, city or follower range | Indian creators with reach and engagement | [Run](https://apify.com/social_developer/india-instagram-influencer-scraper-modashs) |
 
 </details>
